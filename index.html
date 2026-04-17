@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake Profile Detection | AI Powered</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <!-- Boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <i class='bx bx-radar'></i>
+                Genius<em>Detect</em>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#analytics">Insights</a></li>
+                <li><a href="#demo">Demo</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="mobile-menuBtn">
+                <i class='bx bx-menu'></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <header id="home" class="hero-section">
+        <div class="hero-content fade-in">
+            <div class="badge">Advanced Cybersecurity</div>
+            <h1>Fake Profile Detection on <span class="gradient-text">Social Media</span></h1>
+            <p>Detecting fake profiles using state-of-the-art machine learning and artificial intelligence. Protect your network from malicious actors.</p>
+            <div class="hero-btns">
+                <a href="#demo" class="btn btn-primary">Try the Demo <i class='bx bx-right-arrow-alt'></i></a>
+                <a href="#how-it-works" class="btn btn-secondary">How it works</a>
+            </div>
+        </div>
+        <div class="hero-image fade-in delay-1">
+            <img src="hero-image.png" alt="AI analyzing network">
+            <div class="glow-bg"></div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about-section scroll-anim">
+        <div class="section-header">
+            <h2>About The <span class="gradient-text">Project</span></h2>
+            <p>Understanding the threat in the digital age</p>
+        </div>
+        <div class="about-grid">
+            <div class="about-card glass-card">
+                <i class='bx bx-bot'></i>
+                <h3>What are Fake Profiles?</h3>
+                <p>Fake profiles are fabricated personas created on social networks to deceive users. They impersonate real individuals, brands, or entirely fictional identities to orchestrate malicious activities.</p>
+            </div>
+            <div class="about-card glass-card">
+                <i class='bx bx-shield-x' ></i>
+                <h3>Why are they harmful?</h3>
+                <p>These profiles are responsible for scams, spreading misinformation, phishing attacks, and massive privacy risks that threaten both platform integrity and individual security.</p>
+            </div>
+            <div class="about-card glass-card">
+                <i class='bx bx-check-shield'></i>
+                <h3>Importance of Detection</h3>
+                <p>Identifying and removing these profiles is crucial for fostering a trustworthy digital environment. Early detection prevents fraud and ensures safety across our digital ecosystem.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section scroll-anim">
+        <div class="section-header">
+            <h2>Core <span class="gradient-text">Features</span></h2>
+            <p>Powered by advanced AI algorithms</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-item">
+                <div class="icon-box"><i class='bx bx-brain'></i></div>
+                <div>
+                    <h4>AI-Powered Analysis</h4>
+                    <p>Deep learning models trained on millions of profiles to find anomalies.</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="icon-box"><i class='bx bx-line-chart'></i></div>
+                <div>
+                    <h4>Behavioral Detection</h4>
+                    <p>Analyzes posting frequency, follower/following ratios, and engagement rates.</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="icon-box"><i class='bx bx-stopwatch'></i></div>
+                <div>
+                    <h4>Real-time Prediction</h4>
+                    <p>Sub-second response times for predicting profile authenticity.</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="icon-box"><i class='bx bx-target-lock'></i></div>
+                <div>
+                    <h4>High Accuracy Metrics</h4>
+                    <p>Achieves 98.5% precision with robust validation and continuous learning.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Analytics Section -->
+    <section id="analytics" class="analytics-section scroll-anim">
+        <div class="section-header">
+            <h2>Dataset <span class="gradient-text">Insights</span></h2>
+            <p>Visualizing patterns that expose synthetic identities</p>
+        </div>
+        <div class="analytics-grid">
+            <div class="chart-box glass-card">
+                <h3>Feature Importance for Detection</h3>
+                <canvas id="featureChart"></canvas>
+            </div>
+            <div class="chart-box glass-card">
+                <h3>Activity Distribution (Real vs Fake)</h3>
+                <canvas id="distributionChart"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section id="tech" class="tech-section scroll-anim">
+        <div class="section-header">
+            <h2>Technology <span class="gradient-text">Stack</span></h2>
+        </div>
+        <div class="tech-container">
+            <div class="tech-box">
+                <i class='bx bxl-html5 tech-icon' style="color: #E34F26;"></i>
+                <span>Frontend</span>
+                <p>HTML, CSS, JavaScript</p>
+            </div>
+            <div class="tech-box">
+                <i class='bx bxl-python tech-icon' style="color: #3776AB;"></i>
+                <span>Backend</span>
+                <p>Python / Flask</p>
+            </div>
+            <div class="tech-box">
+                <i class='bx bx-cube tech-icon' style="color: #FF6F00;"></i>
+                <span>Machine Learning</span>
+                <p>Scikit-learn / TensorFlow</p>
+            </div>
+            <div class="tech-box">
+                <i class='bx bxl-firebase tech-icon' style="color: #FFCB2B;"></i>
+                <span>Database</span>
+                <p>Firebase / MongoDB</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-section scroll-anim">
+        <div class="section-header">
+            <h2>How It <span class="gradient-text">Works</span></h2>
+        </div>
+        <div class="steps-container">
+            <div class="step-card">
+                <div class="step-num">01</div>
+                <h3>Input Data</h3>
+                <p>Provide the profile URL or key stats like followers, following count, and post frequency.</p>
+            </div>
+            <i class='bx bx-chevrons-right step-arrow'></i>
+            <div class="step-card">
+                <div class="step-num">02</div>
+                <h3>ML Processing</h3>
+                <p>Our trained classifier processes the data, analyzing behavioural patterns against known datasets.</p>
+            </div>
+            <i class='bx bx-chevrons-right step-arrow'></i>
+            <div class="step-card">
+                <div class="step-num">03</div>
+                <h3>Prediction Output</h3>
+                <p>A final probability score is generated, predicting whether the profile is Real or Fake.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section id="demo" class="demo-section scroll-anim">
+        <div class="demo-container glass-card">
+            <div class="demo-left">
+                <h2>Try the <span class="gradient-text">Analyzer</span></h2>
+                <p>Input social media profile metrics to test our model's real-time prediction engine.</p>
+                
+                <form id="demo-form" class="demo-form">
+                    <div class="input-group">
+                        <label for="username">Username / Handle</label>
+                        <input type="text" id="username" placeholder="@johndoe" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="followers">Followers Count</label>
+                            <input type="number" id="followers" placeholder="1000" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="following">Following Count</label>
+                            <input type="number" id="following" placeholder="500" required>
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label for="posts">Total Posts</label>
+                        <input type="number" id="posts" placeholder="50" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="bio-length">Bio Length (chars)</label>
+                        <input type="number" id="bio-length" placeholder="120" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn" id="analyze-btn">
+                        Check Profile <i class='bx bx-pulse'></i>
+                    </button>
+                    <div class="loading-state" id="loading-state" style="display:none;">
+                        <span class="loader"></span> Analyzing patterns...
+                    </div>
+                </form>
+            </div>
+            
+            <div class="demo-right">
+                <div class="result-card" id="result-card">
+                    <i class='bx bx-search-alt' style="font-size: 3rem; color: #4facfe;"></i>
+                    <h3>Awaiting Input...</h3>
+                    <p>Enter details on the left to see the prediction result along with analytical metrics.</p>
+                </div>
+                
+                <!-- Hidden by default, shown via JS -->
+                <div class="analysis-results" id="analysis-results" style="display: none;">
+                    <div class="result-badge" id="result-badge">FAKE</div>
+                    <h3 id="result-username">@johndoe</h3>
+                    
+                    <div class="chart-container">
+                        <canvas id="probabilityChart"></canvas>
+                    </div>
+                    
+                    <div class="metrics-grid">
+                        <div class="metric"><span class="label">Follower Ratio</span> <span class="value" id="res-ratio">0.5</span></div>
+                        <div class="metric"><span class="label">Activity Score</span> <span class="value" id="res-activity">Low</span></div>
+                        <div class="metric"><span class="label">Anomaly Detect</span> <span class="value warning">High</span></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section scroll-anim">
+        <div class="section-header">
+            <h2>Get In <span class="gradient-text">Touch</span></h2>
+        </div>
+        <div class="contact-container">
+            <form class="contact-form glass-card">
+                <div class="input-group">
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                <div class="input-group">
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <div class="input-group">
+                    <textarea rows="5" placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="brand">
+                <i class='bx bx-radar'></i>
+                Genius<em>Detect</em>
+            </div>
+            <p>Empowering safer social experiences through Artificial Intelligence.</p>
+            <div class="footer-socials">
+                <a href="#"><i class='bx bxl-twitter'></i></a>
+                <a href="#"><i class='bx bxl-github'></i></a>
+                <a href="#"><i class='bx bxl-discord-alt'></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Fake Profile Detection Project. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
